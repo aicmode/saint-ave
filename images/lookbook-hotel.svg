@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Hotel Lookbook</title>
+  <desc id="desc">Abstract luxury hotel corridor lookbook image.</desc>
+  <defs>
+    <linearGradient id="hall" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#151311"/>
+      <stop offset=".5" stop-color="#080808"/>
+      <stop offset="1" stop-color="#2a261f"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#151311"/>
+      <stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+    <filter id="noise">
+      <feTurbulence type="fractalNoise" baseFrequency=".65" numOctaves="4"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 .17"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1000" height="1200" fill="url(#hall)"/>
+  <rect width="1000" height="1200" filter="url(#noise)" opacity=".52"/>
+  <path d="M120 0h760l-170 735H290z" fill="#0b0b0b" opacity=".82"/>
+  <path d="M290 735h420l170 465H120z" fill="url(#floor)"/>
+  <path d="M500 0v1200" stroke="#a59a88" stroke-width="2" opacity=".16"/>
+  <g fill="#d8d0c4" opacity=".24">
+    <rect x="210" y="148" width="64" height="410"/>
+    <rect x="726" y="148" width="64" height="410"/>
+  </g>
+  <g fill="#050505">
+    <path d="M433 492h134l32 338H401z"/>
+    <path d="M467 410c14-46 52-46 66 0l34 82H433z"/>
+  </g>
+  <path d="M286 822h428" stroke="#d8d0c4" stroke-width="3" opacity=".18"/>
+  <path d="M360 1032c84-26 196-26 280 0" stroke="#d8d0c4" stroke-width="4" opacity=".12"/>
+</svg>

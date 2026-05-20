@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125" role="img" aria-labelledby="title desc">
+  <title id="title">Leather Jacket</title>
+  <desc id="desc">Minimal black leather jacket artwork on a quiet luxury background.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#191817"/>
+      <stop offset=".58" stop-color="#090909"/>
+      <stop offset="1" stop-color="#2a261f"/>
+    </linearGradient>
+    <linearGradient id="leather" x1=".15" x2=".9" y1=".1" y2=".95">
+      <stop offset="0" stop-color="#48433c"/>
+      <stop offset=".2" stop-color="#111"/>
+      <stop offset=".7" stop-color="#050505"/>
+      <stop offset="1" stop-color="#25221e"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 .15"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="900" height="1125" fill="url(#bg)"/>
+  <rect width="900" height="1125" filter="url(#grain)" opacity=".42"/>
+  <path d="M316 236h268l102 188-72 424H286l-72-424z" fill="url(#leather)"/>
+  <path d="M316 236 236 406l-86 306 118 26 62-264zM584 236l80 170 86 306-118 26-62-264z" fill="#0c0c0c"/>
+  <path d="M383 236h134l-32 214-35 76-35-76z" fill="#080808"/>
+  <path d="M450 527v321" stroke="#777064" stroke-width="3" opacity=".35"/>
+  <path d="M331 308c70 44 116 116 119 219M569 308c-70 44-116 116-119 219" fill="none" stroke="#8f8678" stroke-width="2" opacity=".25"/>
+  <path d="M286 848h328" stroke="#9f9586" stroke-width="2" opacity=".22"/>
+</svg>
