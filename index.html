@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="SAINT AVEは、静けさと野心の間を生きる人のための架空ラグジュアリーストリートブランドです。"
+      content="SAINT AVEは、深夜の都市、雨、黒、レザーの静かな高級感を纏うラグジュアリーストリートECデモサイトです。"
     />
-    <title>SAINT AVE | Luxury Streetwear Concept</title>
+    <title>SAINT AVE | Luxury Streetwear Concept Store</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -29,6 +29,7 @@
     <header class="site-header" data-header>
       <a class="brand-mark magnetic" href="#top" aria-label="SAINT AVE home">SAINT AVE</a>
       <nav class="site-nav" aria-label="Primary navigation">
+        <a class="magnetic" href="#featured">Featured Drop</a>
         <a class="magnetic" href="#collection">Collection</a>
         <a class="magnetic" href="#lookbook">Lookbook</a>
         <a class="magnetic" href="#story">Story</a>
@@ -43,7 +44,13 @@
     <main id="top">
       <section class="hero" aria-label="SAINT AVE campaign">
         <div class="hero-media" data-parallax>
-          <img src="images/saint-ave-hero.png" alt="雨に濡れた深夜の都会を写したSAINT AVEのキャンペーンビジュアル" />
+          <img
+            src="images/generated/hero-midnight-avenue.jpg"
+            alt="雨上がりの深夜、高級ホテル前の濡れた路面に黒いコートのシルエットが立つSAINT AVEの世界観写真"
+            width="1280"
+            height="683"
+            fetchpriority="high"
+          />
         </div>
         <div class="hero-light" aria-hidden="true"></div>
         <div class="hero-shade"></div>
@@ -59,6 +66,61 @@
         <p class="hero-note">New York, after midnight / 01</p>
       </section>
 
+      <section class="section featured-drop" id="featured">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Featured Drop</p>
+          <h2>今季の輪郭を決める、三つの黒。</h2>
+          <p>雨の夜に強く映るアウター、都市の湿度を受け止めるシェル、静かな余韻を残す香り。SAINT AVEの現在地を象徴する限定ドロップです。</p>
+        </div>
+        <div class="featured-grid">
+          <article class="featured-card reveal">
+            <img
+              src="images/generated/featured-wool-coat.jpg"
+              alt="ホテルの車寄せで黒いウールロングコートを着た人物の限定ドロップ写真"
+              width="818"
+              height="1280"
+              loading="lazy"
+            />
+            <div>
+              <span>01 / Outerwear</span>
+              <h3>Black Wool Long Coat</h3>
+              <p>ドロップの中心となるロングコート。夜のホテル前で輪郭が静かに立ち上がる、重さと品を備えた一着です。</p>
+            </div>
+          </article>
+          <article class="featured-card reveal">
+            <img
+              src="images/generated/featured-rain-shell.jpg"
+              alt="雨の都市のアンダーパスで黒い防水シェルジャケットを着た人物の限定ドロップ写真"
+              width="1024"
+              height="1280"
+              loading="lazy"
+            />
+            <div>
+              <span>02 / Weatherwear</span>
+              <h3>Rain Shell Jacket</h3>
+              <p>撥水素材の機能性を、ストリートではなく静かな高級感へ寄せたシェル。濡れた都市の光に馴染みます。</p>
+            </div>
+          </article>
+          <article class="featured-card reveal">
+            <img
+              src="images/generated/featured-fragrance.jpg"
+              alt="暗い大理石の洗面台に置かれた黒いフレグランスボトルの限定ドロップ写真"
+              width="1024"
+              height="1280"
+              loading="lazy"
+            />
+            <div>
+              <span>03 / Objects</span>
+              <h3>Fragrance / Room Mist</h3>
+              <p>レザー、雨、冷えた石材を思わせる香り。服を脱いだあとにもSAINT AVEの余韻を残します。</p>
+            </div>
+          </article>
+        </div>
+        <div class="section-cta reveal">
+          <a class="button button-primary magnetic" href="#collection">View Collection</a>
+        </div>
+      </section>
+
       <section class="section collection" id="collection">
         <div class="section-heading reveal">
           <p class="eyebrow">New Collection</p>
@@ -66,86 +128,58 @@
           <p>深夜の都市、高級ホテルのロビー、雨に濡れた石畳。SAINT AVEの新作は、控えめな佇まいと確かな素材感を重ねたコレクションです。</p>
         </div>
 
-        <div class="product-grid" aria-label="SAINT AVE collection">
-          <button
-            class="product-card reveal magnetic"
-            type="button"
-            data-product="Leather Jacket"
-            data-price="$1,840"
-            data-image="images/product-leather-jacket.png"
-            data-description="しなやかなブラックレザーに、夜の街灯のような艶を残した一着。構築的なシルエットで、静かに存在感を放ちます。"
-            data-material="ラムスキンレザー / キュプラライニング"
-            data-fit="やや短めの丈感。肩まわりは自然に落ちる設計。"
-          >
-            <span class="product-image">
-              <img src="images/product-leather-jacket.png" alt="SAINT AVEのブラックレザージャケット" />
-            </span>
-            <span class="product-meta">
-              <span class="product-title">Leather Jacket</span>
-              <span class="product-desc">艶を抑えたラムスキン。都会的なクロップドシルエット。</span>
-              <span class="product-price">$1,840</span>
-            </span>
-          </button>
+        <div class="commerce-controls reveal" aria-label="Collection controls">
+          <div class="filter-group" aria-label="Category Filter" data-filter-group>
+            <span>Category Filter</span>
+            <button class="is-active magnetic" type="button" data-filter="All">All</button>
+            <button class="magnetic" type="button" data-filter="Outerwear">Outerwear</button>
+            <button class="magnetic" type="button" data-filter="Tops">Tops</button>
+            <button class="magnetic" type="button" data-filter="Bottoms">Bottoms</button>
+            <button class="magnetic" type="button" data-filter="Footwear">Footwear</button>
+            <button class="magnetic" type="button" data-filter="Accessories">Accessories</button>
+          </div>
+          <label class="sort-control">
+            <span>Sort By</span>
+            <select data-sort>
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="category">Category</option>
+            </select>
+          </label>
+        </div>
 
-          <button
-            class="product-card reveal magnetic"
-            type="button"
-            data-product="Oversized Hoodie"
-            data-price="$620"
-            data-image="images/product-oversized-hoodie.png"
-            data-description="厚みのあるコットンフリースを、余白のあるシルエットで仕立てたフーディ。ラフさではなく、静かな重さを感じる一枚です。"
-            data-material="ヘビーウェイトコットン / 起毛フリース"
-            data-fit="ゆとりのあるオーバーサイズ。袖と裾はすっきり収まる設計。"
-          >
-            <span class="product-image">
-              <img src="images/product-oversized-hoodie.png" alt="SAINT AVEのブラックオーバーサイズフーディ" />
-            </span>
-            <span class="product-meta">
-              <span class="product-title">Oversized Hoodie</span>
-              <span class="product-desc">重厚なコットンフリース。ホテルの静けさを思わせる質感。</span>
-              <span class="product-price">$620</span>
-            </span>
-          </button>
+        <div class="product-grid" aria-label="SAINT AVE collection" data-product-grid></div>
 
-          <button
-            class="product-card reveal magnetic"
-            type="button"
-            data-product="Minimal Watch"
-            data-price="$2,150"
-            data-image="images/product-minimal-watch.png"
-            data-description="黒の文字盤、削ぎ落とした針、マットな金属の陰影。時間を主張せず、手元に静かな緊張感を添えるウォッチです。"
-            data-material="マットステンレススチール / ブラックストラップ"
-            data-fit="薄型ケース。ジャケットの袖口に自然に収まるサイズ感。"
-          >
-            <span class="product-image">
-              <img src="images/product-minimal-watch.png" alt="SAINT AVEのブラックミニマルウォッチ" />
-            </span>
-            <span class="product-meta">
-              <span class="product-title">Minimal Watch</span>
-              <span class="product-desc">黒い文字盤と金属の反射。余計な装飾を削ぎ落とした一本。</span>
-              <span class="product-price">$2,150</span>
-            </span>
-          </button>
+        <div class="collection-invite reveal">
+          <p>限定カラー、先行サイズ、非公開ドロップはPrivate Listで先に案内されます。</p>
+          <a class="button button-ghost magnetic" href="#private-list">Request Private List</a>
+        </div>
+      </section>
 
-          <button
-            class="product-card reveal magnetic"
-            type="button"
-            data-product="Black Sneaker"
-            data-price="$780"
-            data-image="images/product-black-sneaker.png"
-            data-description="濡れた路面に映る光を受ける、なめらかなブラックレザー。日常のスニーカーを、夜の装いへ引き上げます。"
-            data-material="カーフレザー / ラバーソール"
-            data-fit="標準的なサイズ感。甲まわりはややすっきり。"
-          >
-            <span class="product-image">
-              <img src="images/product-black-sneaker.png" alt="SAINT AVEのブラックレザースニーカー" />
-            </span>
-            <span class="product-meta">
-              <span class="product-title">Black Sneaker</span>
-              <span class="product-desc">カーフレザーと低いソール。雨上がりの都市に馴染む一足。</span>
-              <span class="product-price">$780</span>
-            </span>
-          </button>
+      <section class="section material-notes" aria-label="Material Notes">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Material Notes</p>
+          <h2>素材は、声を張らないために選ぶ。</h2>
+          <p>SAINT AVEの素材は、近づいたときにだけ違いが伝わることを大切にしています。暗い光の下で、艶、厚み、冷たさが静かに残るものだけを選びます。</p>
+        </div>
+        <div class="material-grid">
+          <article class="material-card reveal">
+            <span>Leather</span>
+            <p>しなやかなラムスキンとカーフを中心に、過度な光沢を避けた黒の表情を採用。雨上がりの都市に馴染む艶を残します。</p>
+          </article>
+          <article class="material-card reveal">
+            <span>Wool</span>
+            <p>ロングコートとパンツには、密度と落ち感を両立するウールを使用。輪郭を保ちながら、動いたときに柔らかく沈みます。</p>
+          </article>
+          <article class="material-card reveal">
+            <span>Cotton</span>
+            <p>フーディとキャップは、厚みのあるコットンを静かな質感に整えています。日常の素材を、夜の装いへ引き上げます。</p>
+          </article>
+          <article class="material-card reveal">
+            <span>Metal</span>
+            <p>リングやウォッチの金属は、強い装飾ではなく冷たい反射を重視。黒の中に小さな緊張感を作ります。</p>
+          </article>
         </div>
       </section>
 
@@ -156,31 +190,55 @@
         </div>
         <div class="lookbook-track" data-lookbook-track>
           <article class="lookbook-panel reveal">
-            <img src="images/saint-ave-hero.png" alt="深夜のニューヨークを思わせる雨のストリート" />
+            <img
+              src="images/generated/lookbook-rain-street.jpg"
+              alt="雨に濡れた深夜のホテル前を黒いロングコートの人物が歩くルックブック写真"
+              width="1024"
+              height="1280"
+              loading="lazy"
+            />
             <div>
               <span>01</span>
               <p>雨の路面に、黒だけが残る。</p>
             </div>
           </article>
           <article class="lookbook-panel reveal">
-            <img src="images/product-leather-jacket.png" alt="ブラックレザーの質感を見せるルックブック写真" />
+            <img
+              src="images/generated/lookbook-hotel-lobby.jpg"
+              alt="暗い大理石のホテルロビーで黒い服とレザートートを合わせたルックブック写真"
+              width="818"
+              height="1280"
+              loading="lazy"
+            />
             <div>
               <span>02</span>
+              <p>ホテルの静けさを、服の重さに変える。</p>
+            </div>
+          </article>
+          <article class="lookbook-panel reveal">
+            <img
+              src="images/generated/lookbook-leather-metal.jpg"
+              alt="雨粒のついた黒いレザーとシルバーリング、黒い時計を近くで見せるルックブック写真"
+              width="1024"
+              height="1280"
+              loading="lazy"
+            />
+            <div>
+              <span>03</span>
               <p>光を拾うレザー。声を張らない強さ。</p>
             </div>
           </article>
           <article class="lookbook-panel reveal">
-            <img src="images/product-minimal-watch.png" alt="ブラックウォッチのルックブック写真" />
-            <div>
-              <span>03</span>
-              <p>時間さえ、静かに見せる。</p>
-            </div>
-          </article>
-          <article class="lookbook-panel reveal">
-            <img src="images/product-black-sneaker.png" alt="雨に濡れた路面とブラックスニーカーのルックブック写真" />
+            <img
+              src="images/generated/lookbook-rain-shell.jpg"
+              alt="雨上がりの都市の回廊で黒いシェルジャケットを着た人物のルックブック写真"
+              width="1024"
+              height="1280"
+              loading="lazy"
+            />
             <div>
               <span>04</span>
-              <p>濡れた石畳に、輪郭だけが残る。</p>
+              <p>濡れた街で、機能は静かに見せる。</p>
             </div>
           </article>
         </div>
@@ -188,7 +246,15 @@
 
       <section class="story section" id="story">
         <div class="story-layout">
-          <div class="story-kicker reveal">SA / 07</div>
+          <figure class="story-image reveal">
+            <img
+              src="images/generated/story-midnight-avenue.jpg"
+              alt="雨上がりの深夜、空の通りとホテルの光が反射するSAINT AVEのブランドストーリー写真"
+              width="818"
+              height="1280"
+              loading="lazy"
+            />
+          </figure>
           <div class="story-copy reveal">
             <p class="eyebrow">Brand Story</p>
             <h2>ブランドストーリー</h2>
@@ -197,6 +263,9 @@
             </p>
             <p>
               削ぎ落とされたデザイン、上質な素材、計算されたシルエット。すべては、言葉よりも雄弁に語るために。
+            </p>
+            <p>
+              深夜のホテル、雨の匂い、黒いレザーに落ちる小さな光。SAINT AVEは、都市の隙間に残る静かな緊張感を日常の装いへ移します。
             </p>
           </div>
         </div>
@@ -222,32 +291,37 @@
     <div class="product-modal" data-modal aria-hidden="true">
       <div class="modal-backdrop" data-modal-close></div>
       <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-        <button class="modal-close magnetic" type="button" aria-label="閉じる" data-modal-close>Close</button>
+        <button class="modal-close magnetic" type="button" aria-label="Close modal" data-modal-close>Close</button>
         <div class="modal-image">
-          <img data-modal-image src="images/product-leather-jacket.png" alt="" />
+          <img data-modal-image src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="" />
         </div>
         <div class="modal-content">
-          <p class="eyebrow">SAINT AVE Collection</p>
+          <p class="eyebrow" data-modal-category>SAINT AVE Collection</p>
           <h2 id="modal-title" data-modal-title>Leather Jacket</h2>
           <p class="modal-price" data-modal-price>$1,840</p>
           <p data-modal-description></p>
           <dl>
             <div>
-              <dt>素材</dt>
+              <dt>Material</dt>
               <dd data-modal-material></dd>
             </div>
             <div>
-              <dt>サイズ感</dt>
+              <dt>Fit</dt>
               <dd data-modal-fit></dd>
             </div>
+            <div>
+              <dt>Styling</dt>
+              <dd data-modal-styling></dd>
+            </div>
           </dl>
+          <a class="button button-primary magnetic modal-cta" href="#private-list" data-modal-close>Request Access</a>
         </div>
       </section>
     </div>
 
     <footer class="site-footer">
       <p>SAINT AVE</p>
-      <span>架空ラグジュアリーストリートブランド / ポートフォリオ作品</span>
+      <span>架空ラグジュアリーストリートブランド / ECデモサイト</span>
     </footer>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
